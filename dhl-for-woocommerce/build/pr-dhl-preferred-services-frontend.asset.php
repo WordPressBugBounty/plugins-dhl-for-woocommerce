@@ -1,1 +1,1 @@
-<?php return array('dependencies' => array('lodash', 'react', 'wc-blocks-checkout', 'wc-blocks-data-store', 'wc-price-format', 'wp-components', 'wp-data', 'wp-element', 'wp-i18n'), 'version' => 'f18842e8df161983033d');
+<?php return array('dependencies' => array('lodash', 'react', 'wc-blocks-checkout', 'wc-blocks-data-store', 'wc-price-format', 'wp-components', 'wp-data', 'wp-element', 'wp-i18n'), 'version' => '18f169915123d19eaaf7');
